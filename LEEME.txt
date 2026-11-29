@@ -1,0 +1,48 @@
+CONECTA — Proyecto inicial
+==========================
+
+REQUISITOS
+- Navegador moderno.
+- Proyecto Supabase.
+- Servidor local (por ejemplo, VS Code Live Server).
+
+PASO 1 — CONFIGURAR SUPABASE
+1. Crea un proyecto Supabase independiente para CONECTA.
+2. Entra a Project Settings > API.
+3. Copia Project URL y la clave publicable (publishable/anon).
+4. Pega ambos valores en js/config.js.
+5. Nunca uses la clave service_role en el navegador.
+
+PASO 2 — CREAR TABLAS Y STORAGE
+1. Abre SQL Editor en Supabase.
+2. Abre supabase/schema.sql de este proyecto.
+3. Copia y ejecuta el SQL completo.
+4. En Authentication > Providers, habilita Email.
+5. En Authentication > URL Configuration, agrega la URL de tu sitio y la URL local de pruebas.
+
+PASO 3 — EJECUTAR
+Abre la carpeta CONECTA en Visual Studio Code y ejecuta index.html con Live Server.
+No abras el archivo directamente con doble clic porque los módulos JavaScript necesitan un servidor.
+
+FUNCIONES INCLUIDAS EN ESTA PRIMERA BASE
+- Registro con correo y contraseña.
+- Inicio y cierre de sesión.
+- Perfil básico editable.
+- Publicaciones de texto, imágenes y videos directamente en el Inicio (index.html).
+- Me gusta y eliminación de publicaciones propias.
+- Actualización del muro en tiempo real cuando se activa la publicación Realtime de Supabase.
+- Almacenamiento privado con URLs firmadas y políticas RLS.
+
+PENDIENTE PARA LAS SIGUIENTES ETAPAS
+- Solicitudes y lista de amigos.
+- Chat privado en tiempo real.
+- Comentarios.
+- Historias y videos cortos tipo Reels.
+- Descubrimiento y compatibilidad de perfiles.
+- Bloqueos, reportes y controles de privacidad.
+- Moderación y herramientas administrativas.
+
+IMPORTANTE
+Este es un punto de partida funcional, no una red social lista para producción.
+Antes de abrir el registro al público hay que completar privacidad, moderación,
+validaciones, límites anti-spam, recuperación de cuenta y pruebas de seguridad.

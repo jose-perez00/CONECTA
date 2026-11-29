@@ -1,0 +1,6 @@
+# Archivos locales que no deben publicarse
+*.log
+node_modules/
+.DS_Store
+Thumbs.db
+# No publiques credenciales reales: usa config-ejemplo.js y crea config.js aparte

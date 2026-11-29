@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1769e0">
+  <title>Amigos - CONECTA</title>
+
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/amigo.css">
+<script src="js/theme.js"></script></head>
+
+<body>
+
+  <header class="topbar">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">C</span> CONECTA
+    </a>
+
+    <label class="search friends-top-search">
+      <span>⌕</span>
+      <input id="globalSearch" type="search" placeholder="Buscar personas">
+    </label>
+
+    <nav class="top-actions">
+      <a class="icon-btn" href="index.html">⌂</a>
+      <a class="icon-btn" href="amigos.html">♧</a>
+      <a class="icon-btn" href="mensajes.html">✉</a>      <a class="icon-btn" href="juegos.html">🎮</a>
+      <a class="avatar small" id="headerAvatar" href="perfil.html">?</a>
+      <button class="text-btn" id="logoutBtn">Salir</button>
+    </nav>
+  </header>
+
+  <main class="friends-layout">
+
+    <aside class="friends-sidebar">
+
+      <div class="friends-user">
+        <div class="avatar" id="sidebarAvatar">?</div>
+        <div>
+          <strong id="sidebarName">Mi cuenta</strong>
+          <small>Comunidad CONECTA</small>
+        </div>
+      </div>
+
+      <a class="friends-nav-link" href="index.html">
+        🏠 <span>Inicio</span>
+      </a>
+
+      <a class="friends-nav-link active" href="amigos.html">
+        👥 <span>Amigos</span>
+      </a>
+
+      <a class="friends-nav-link" href="mensajes.html">
+        💬 <span>Mensajes</span>
+      </a>
+
+      <a class="friends-nav-link" href="perfil.html">
+        👤 <span>Mi perfil</span>
+      </a>
+
+      <div class="friends-side-note">
+        <strong>Las amistades comienzan con respeto.</strong>
+        <p>
+          Conecta con personas, conversa y cuida
+          siempre tu información personal.
+        </p>
+      </div>
+
+    </aside>
+
+    <section class="friends-main">
+
+      <div class="friends-title-row">
+        <div>
+          <p class="eyebrow">TU COMUNIDAD</p>
+          <h1>Amigos</h1>
+          <p class="friends-subtitle">
+            Encuentra personas y crea nuevas conexiones.
+          </p>
+        </div>
+
+        <div class="friends-total">
+          <strong id="friendsTotal">0</strong>
+          <span>amigos</span>
+        </div>
+      </div>
+
+      <nav class="friends-tabs">
+
+        <button class="friends-tab active" data-tab="discover">
+          🔎 Buscar personas
+        </button>
+
+        <button class="friends-tab" data-tab="received">
+          📩 Recibidas
+          <span class="tab-count" id="receivedCount">0</span>
+        </button>
+
+        <button class="friends-tab" data-tab="sent">
+          📤 Enviadas
+        </button>
+
+        <button class="friends-tab" data-tab="list">
+          👥 Mis amigos
+        </button>
+
+      </nav>
+
+      <!-- BUSCAR PERSONAS -->
+      <section class="friends-panel active" id="panel-discover">
+
+        <div class="friends-search-box">
+          <div>
+            <h2>Descubre personas</h2>
+            <p>Busca por nombre o ciudad.</p>
+          </div>
+
+          <div class="friends-search-controls">
+            <input id="peopleSearch" type="search" placeholder="Ej. María, San Salvador..." maxlength="80">
+
+            <button class="primary-btn" id="searchPeopleBtn">
+              Buscar
+            </button>
+          </div>
+        </div>
+
+        <div id="discoverList" class="people-grid">
+          <div class="friends-empty">
+            Escribe un nombre o ciudad para buscar personas.
+          </div>
+        </div>
+
+      </section>
+
+      <!-- SOLICITUDES RECIBIDAS -->
+      <section class="friends-panel" id="panel-received">
+
+        <div class="panel-heading">
+          <div>
+            <h2>Solicitudes recibidas</h2>
+            <p>Personas que quieren conectar contigo.</p>
+          </div>
+        </div>
+
+        <div id="receivedList" class="people-grid">
+          <div class="friends-empty">Cargando solicitudes...</div>
+        </div>
+
+      </section>
+
+      <!-- SOLICITUDES ENVIADAS -->
+      <section class="friends-panel" id="panel-sent">
+
+        <div class="panel-heading">
+          <div>
+            <h2>Solicitudes enviadas</h2>
+            <p>Solicitudes que esperan respuesta.</p>
+          </div>
+        </div>
+
+        <div id="sentList" class="people-grid">
+          <div class="friends-empty">Cargando solicitudes...</div>
+        </div>
+
+      </section>
+
+      <!-- MIS AMIGOS -->
+      <section class="friends-panel" id="panel-list">
+
+        <div class="panel-heading">
+          <div>
+            <h2>Mis amigos</h2>
+            <p>Personas con las que ya conectaste.</p>
+          </div>
+        </div>
+
+        <div id="myFriendsList" class="people-grid">
+          <div class="friends-empty">Cargando amigos...</div>
+        </div>
+
+      </section>
+
+      <p class="friends-footer">
+        CONECTA © 2026 · Trata a todas las personas con respeto.
+      </p>
+
+    </section>
+
+  </main>
+
+  <div id="friendsToast" class="friends-toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="js/amigos.js"></script>
+
+
+
+</html>

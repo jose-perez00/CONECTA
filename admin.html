@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Administración — CONECTA</title>
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/admin.css">
+  <script src="js/theme.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html"><span class="brand-mark">C</span> CONECTA · Admin</a>
+    <nav class="top-actions">
+      <a class="icon-btn" href="index.html">⌂</a>
+      <button class="text-btn" id="logoutBtn">Salir</button>
+    </nav>
+  </header>
+
+  <main class="admin-layout">
+    <div class="welcome-row">
+      <div><p class="eyebrow">PANEL ADMINISTRATIVO</p><h1>Control de usuarios, contenido y reportes</h1></div>
+    </div>
+
+    <nav class="admin-tabs">
+      <button class="admin-tab active" data-tab="users">👤 Usuarios</button>
+      <button class="admin-tab" data-tab="posts">📝 Publicaciones</button>
+      <button class="admin-tab" data-tab="reports">🚩 Reportes</button>
+      <button class="admin-tab" data-tab="log">🛡 Bitácora</button>
+    </nav>
+
+    <section id="tab-users" class="admin-panel">
+      <div class="section-heading"><h2>Usuarios registrados</h2></div>
+      <div id="usersList" class="admin-list"><div class="card loading">Cargando...</div></div>
+    </section>
+
+    <section id="tab-posts" class="admin-panel hidden">
+      <div class="section-heading"><h2>Publicaciones recientes</h2></div>
+      <div id="postsAdmin" class="admin-list"><div class="card loading">Cargando...</div></div>
+    </section>
+
+    <section id="tab-reports" class="admin-panel hidden">
+      <div class="section-heading"><h2>Reportes</h2></div>
+      <div id="reportsList" class="admin-list"><div class="card loading">Cargando...</div></div>
+    </section>
+
+    <section id="tab-log" class="admin-panel hidden">
+      <div class="section-heading"><h2>Bitácora de acciones</h2></div>
+      <div id="logList" class="admin-list"><div class="card loading">Cargando...</div></div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" role="status"></div>
+  <script type="module" src="js/admin.js"></script>
+</body>
+</html>

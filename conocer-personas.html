@@ -1,0 +1,94 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#1769e0">
+    <title>Conocer personas | CONECTA</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="css/conocer-personas.css">
+<script src="js/theme.js"></script></head>
+
+<body>
+
+<header class="cp-header">
+    <a href="index.html" class="cp-logo">CONECTA<span>♥</span></a>
+
+    <a href="index.html" class="cp-volver">← Volver</a>
+</header>
+
+<main class="cp-container">
+
+    <section class="cp-banner">
+        <div>
+            <span class="cp-etiqueta">NUEVAS CONEXIONES</span>
+            <h1>Quizás aquí esté tu próxima historia ❤️</h1>
+            <p>Conoce personas, encuentra amistades y descubre el amor.</p>
+        </div>
+    </section>
+
+    <section class="cp-categorias">
+
+        <button class="cp-categoria activa" data-tipo="todos">
+            🌎 Todos
+        </button>
+
+        <button class="cp-categoria" data-tipo="amistad">
+            🤝 Amistad
+        </button>
+
+        <button class="cp-categoria" data-tipo="noviazgo">
+            💕 Noviazgo
+        </button>
+
+        <button class="cp-categoria" data-tipo="seria">
+            ❤️ Relación seria
+        </button>
+
+    </section>
+
+    <section class="cp-filtros">
+
+        <input type="search"
+               id="cpBuscar"
+               placeholder="Buscar por nombre...">
+
+        <input type="text"
+               id="cpCiudad"
+               placeholder="Ciudad...">
+
+        <select id="cpEdad">
+            <option value="">Todas las edades</option>
+            <option value="18-25">18 - 25 años</option>
+            <option value="26-35">26 - 35 años</option>
+            <option value="36-45">36 - 45 años</option>
+            <option value="46-100">46 años o más</option>
+        </select>
+
+        <button id="cpFiltrar">Buscar</button>
+
+    </section>
+
+    <section class="cp-titulo">
+        <div>
+            <h2>Personas para conocer</h2>
+            <p>Descubre nuevas conexiones en CONECTA.</p>
+        </div>
+
+        <span id="cpContador">0 personas</span>
+    </section>
+
+    <div id="cpPersonas" class="cp-grid">
+        <p class="cp-cargando">Cargando personas...</p>
+    </div>
+
+</main>
+
+<div id="cpMensaje" class="cp-mensaje"></div>
+
+<script type="module" src="js/conocer-personas.js"></script>
+
+
+</html>
+

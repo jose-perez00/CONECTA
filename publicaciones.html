@@ -1,0 +1,50 @@
+﻿
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Publicaciones - CONECTA</title>
+    <link rel="stylesheet" href="../css/publicaciones.css">
+<script src="js/theme.js"></script></head>
+<body>
+
+<div class="publicaciones-container">
+
+    <header class="pub-header">
+        <h2>CON<span>ECTA</span></h2>
+        <p>Comparte tus momentos con el mundo</p>
+    </header>
+
+    <!-- Crear publicación -->
+    <section class="crear-publicacion">
+
+        <div class="crear-top">
+            <img src="https://i.pravatar.cc/100?img=12" id="miFoto">
+            <textarea id="textoPublicacion"
+                placeholder="¿Qué estás pensando?"></textarea>
+        </div>
+
+        <div id="vistaPrevia"></div>
+
+        <div class="crear-opciones">
+            <label for="archivoPublicacion">
+                📷 Foto / Video
+            </label>
+            <input type="file" id="archivoPublicacion"
+                accept="image/*,video/*" hidden>
+
+            <button id="btnPublicar">Publicar</button>
+        </div>
+
+    </section>
+
+    <!-- Muro -->
+    <main id="muroPublicaciones"></main>
+
+</div>
+
+<script src="../js/publicaciones.js"></script>
+
+</html>
+

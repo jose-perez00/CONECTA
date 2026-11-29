@@ -1,0 +1,257 @@
+/* =====================================
+   CONECTA - ESTILOS DE MENSAJES
+===================================== */
+
+.messages-layout {
+  max-width: 1360px;
+  margin: 28px auto;
+  padding: 0 22px;
+  display: grid;
+  grid-template-columns: 290px minmax(0, 1fr);
+  gap: 27px;
+  align-items: start;
+}
+
+.messages-sidebar {
+  position: sticky;
+  top: 94px;
+}
+
+.messages-user {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 10px 8px 22px;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 12px;
+}
+
+.messages-user strong,
+.messages-user small {
+  display: block;
+}
+
+.messages-user small {
+  font-size: 11px;
+  color: var(--muted);
+  margin-top: 4px;
+}
+
+.messages-nav-link {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 13px 14px;
+  margin: 3px 0;
+  border-radius: 11px;
+  text-decoration: none;
+  color: #46536a;
+  font-weight: 600;
+}
+
+.messages-nav-link:hover,
+.messages-nav-link.active {
+  background: #e8f1ff;
+  color: var(--blue);
+}
+
+.messages-list-heading {
+  margin: 26px 8px 10px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+}
+
+.messages-list-heading strong {
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  color: var(--muted);
+}
+
+.conversation-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.conversation-item {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  width: 100%;
+  padding: 11px 12px;
+  border: 0;
+  border-radius: 11px;
+  background: transparent;
+  cursor: pointer;
+  text-align: left;
+  font: inherit;
+}
+
+.conversation-item:hover {
+  background: #f2f6fd;
+}
+
+.conversation-item.active {
+  background: #e8f1ff;
+}
+
+.conversation-item .avatar {
+  flex-shrink: 0;
+}
+
+.conversation-meta {
+  min-width: 0;
+}
+
+.conversation-meta strong {
+  display: block;
+  font-size: 14px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.conversation-meta small {
+  display: block;
+  color: var(--muted);
+  font-size: 12px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.messages-empty {
+  padding: 18px 12px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.messages-main {
+  min-height: 560px;
+}
+
+.messages-placeholder {
+  text-align: center;
+  padding: 90px 30px;
+}
+
+.placeholder-icon {
+  font-size: 58px;
+  margin-bottom: 14px;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.chat-box {
+  display: flex;
+  flex-direction: column;
+  height: 620px;
+  overflow: hidden;
+}
+
+.chat-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--line);
+}
+
+.chat-header small {
+  display: block;
+  color: var(--muted);
+  font-size: 12px;
+  margin-top: 3px;
+}
+
+.chat-messages {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 20px;
+  background: #f6f8fc;
+}
+
+.bubble {
+  max-width: 72%;
+  padding: 11px 15px;
+  border-radius: 18px;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.bubble.mine {
+  align-self: flex-end;
+  background: var(--blue, #1769e0);
+  color: #fff;
+  border-bottom-right-radius: 5px;
+}
+
+.bubble.theirs {
+  align-self: flex-start;
+  background: #fff;
+  color: #222;
+  border: 1px solid var(--line);
+  border-bottom-left-radius: 5px;
+}
+
+.bubble small {
+  display: block;
+  font-size: 10px;
+  margin-top: 5px;
+  opacity: .65;
+  text-align: right;
+}
+
+.chat-input-row {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+  padding: 14px 16px;
+  border-top: 1px solid var(--line);
+  background: #fff;
+}
+
+.chat-input-row textarea {
+  flex: 1;
+  min-width: 0;
+  resize: none;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  padding: 11px 16px;
+  font: inherit;
+  outline: none;
+  max-height: 120px;
+}
+
+.chat-input-row textarea:focus {
+  border-color: var(--blue);
+}
+
+.chat-input-row button {
+  border-radius: 22px;
+}
+
+@media (max-width: 900px) {
+  .messages-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .messages-sidebar {
+    position: static;
+  }
+
+  .chat-box {
+    height: 540px;
+  }
+
+  .bubble {
+    max-width: 85%;
+  }
+}

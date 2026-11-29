@@ -1,0 +1,97 @@
+﻿<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1769e0">
+  <title>Mensajes - CONECTA</title>
+
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/mensajes.css">
+<script src="js/theme.js"></script></head>
+
+<body>
+
+  <header class="topbar">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">C</span> CONECTA
+    </a>
+
+    <nav class="top-actions">
+      <a class="icon-btn" href="index.html">⌂</a>
+      <a class="icon-btn" href="amigos.html">♧</a>
+      <a class="icon-btn active" href="mensajes.html">✉</a>
+      <a class="avatar small" id="headerAvatar" href="perfil.html">?</a>
+      <button class="text-btn" id="logoutBtn">Salir</button>
+    </nav>
+  </header>
+
+  <main class="messages-layout">
+
+    <aside class="messages-sidebar">
+
+      <div class="messages-user">
+        <div class="avatar" id="sidebarAvatar">?</div>
+        <div>
+          <strong id="sidebarName">Mi cuenta</strong>
+          <small>Mensajes CONECTA</small>
+        </div>
+      </div>
+
+      <a class="messages-nav-link" href="index.html">🏠 <span>Inicio</span></a>
+      <a class="messages-nav-link" href="amigos.html">👥 <span>Amigos</span></a>
+      <a class="messages-nav-link active" href="mensajes.html">💬 <span>Mensajes</span></a>
+      <a class="messages-nav-link" href="perfil.html">👤 <span>Mi perfil</span></a>
+
+      <div class="messages-list-heading">
+        <strong>Conversaciones</strong>
+      </div>
+
+      <div id="conversationList" class="conversation-list">
+        <div class="messages-empty">Cargando conversaciones...</div>
+      </div>
+
+    </aside>
+
+    <section class="messages-main">
+
+      <div id="noChat" class="messages-placeholder card">
+        <div class="placeholder-icon">💬</div>
+        <h2>Elige una conversación</h2>
+        <p class="muted">Selecciona un amigo de la lista para empezar a chatear.</p>
+      </div>
+
+      <div id="chatBox" class="chat-box hidden">
+
+        <div class="chat-header">
+          <div class="avatar" id="chatAvatar">?</div>
+          <div>
+            <strong id="chatName">Usuario</strong>
+            <small id="chatCity">Conectando...</small>
+          </div>
+        </div>
+
+        <div id="chatMessages" class="chat-messages">
+          <div class="messages-empty">Cargando mensajes...</div>
+        </div>
+
+        <div class="chat-input-row">
+          <textarea id="messageInput" rows="1" placeholder="Escribe un mensaje..." maxlength="2000"></textarea>
+          <button class="primary-btn" id="sendBtn">Enviar</button>
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <div id="messagesToast" class="friends-toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="js/mensajes.js"></script>
+
+
+
+</html>

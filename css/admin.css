@@ -1,0 +1,19 @@
+/* ===== PANEL DE ADMINISTRACIÓN ===== */
+.admin-layout{max-width:900px;margin:28px auto;padding:0 22px}
+.admin-tabs{display:flex;gap:8px;margin:18px 0;flex-wrap:wrap}
+.admin-tab{border:1px solid #dfe6ef;background:#fff;border-radius:20px;padding:9px 18px;font-weight:700;color:#41516b}
+.admin-tab.active{background:var(--blue);border-color:var(--blue);color:#fff}
+html.oscuro .admin-tab{background:#151f2e;border-color:#31435c;color:var(--ink)}
+html.oscuro .admin-tab.active{background:var(--blue);color:#fff}
+.admin-list{display:grid;gap:12px}
+.admin-row{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:14px 16px;flex-wrap:wrap}
+.admin-row small{display:block;color:var(--muted);margin-top:2px}
+.admin-row-badges{display:flex;gap:6px;align-items:center}
+.badge{background:#eef3fa;border-radius:10px;padding:3px 10px;font-size:11px;font-weight:700;color:#41516b}
+.badge.admin{background:#fdeef4;color:#c22557}
+html.oscuro .badge{background:#1a2434;color:#c4d2e6}
+.admin-actions{display:flex;gap:8px}
+.outline-btn.small{padding:7px 14px;font-size:12px}
+.outline-btn.danger{border-color:#e94d86;color:#c22557}
+.outline-btn.danger:hover{background:#fdeef4}
+.admin-post-text{margin-top:6px;color:var(--muted);font-size:13px;max-width:520px}

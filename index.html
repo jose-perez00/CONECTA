@@ -1,0 +1,139 @@
+﻿<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1769e0">
+  <meta name="description" content="CONECTA: amistades, conversaciones y nuevas conexiones.">
+  <title>CONECTA — Inicio</title>
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="stylesheet" href="css/responsive.css">
+<script src="js/theme.js"></script></head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html"><span class="brand-mark">C</span> CONECTA</a>
+    <label class="search"><span>⌕</span><input id="searchInput" placeholder="Buscar personas o publicaciones"></label>
+    <nav class="top-actions">
+      <button class="icon-btn" id="homeBtn" title="Inicio">⌂</button>
+      <a class="icon-btn" href="amigos.html" title="Amigos">♧</a>
+      <a class="icon-btn" href="mensajes.html" title="Mensajes">✉</a>
+      <a class="icon-btn" href="juegos.html" title="Juegos">🎮</a>
+      <button class="avatar small" id="myAvatar" title="Mi perfil">?</button>
+      <button class="text-btn" id="logoutBtn">Salir</button>
+    </nav>
+  </header>
+
+  <main class="layout">
+    <aside class="sidebar">
+      <div class="profile-mini">
+        <div class="avatar" id="sideAvatar">?</div>
+        <div><strong id="sideName">Mi perfil</strong><small id="sideEmail">Conectado a CONECTA</small></div>
+      </div>
+      <button class="side-link active" data-section="feed">🏠 <span>Inicio</span></button>
+      <a class="side-link" href="amigos.html">👥 <span>Amigos</span></a>
+      <a class="side-link" href="mensajes.html">💬 <span>Mensajes</span></a>
+      <a class="side-link" href="conocer-personas.html">💗 <span>Conocer personas</span></a>
+      <a class="side-link" href="juegos.html">🎮 <span>Juegos</span></a>
+      <button class="side-link" data-section="profile">👤 <span>Mi perfil</span></button>
+      <div class="sidebar-note"><strong>Un espacio para conectar</strong><p>Comparte con respeto, crea amistades y descubre nuevas conexiones.</p></div>
+    </aside>
+
+    <section class="feed-column">
+      <div class="welcome-row">
+        <div><p class="eyebrow">TU COMUNIDAD</p><h1 id="welcomeTitle">Hola, bienvenido a CONECTA</h1></div>
+        <span class="online-dot">● En línea</span>
+      </div>
+
+      <section class="stories card">
+        <div class="story-heading"><strong>Momentos</strong><small>Historias de 24 horas</small></div>
+        <div id="storiesRail" class="stories-rail">
+          <button class="story story-create" id="storyCreateBtn" title="Crear historia">
+            <span class="story-plus">＋</span>
+            <small>Crear historia</small>
+          </button>
+        </div>
+      </section>
+
+      <div id="storyComposer" class="card story-composer hidden">
+        <div class="composer-top">
+          <div class="avatar" id="storyAvatar">?</div>
+          <textarea id="storyText" rows="2" placeholder="Escribe algo junto a tu historia (opcional)"></textarea>
+        </div>
+        <div class="composer-bottom">
+          <label class="attach">▧ Foto o video corto <input type="file" id="storyMediaInput" accept="image/*,video/mp4,video/webm,video/quicktime"></label>
+          <select id="storyVisibility" title="Quién puede ver esta historia">
+            <option value="public">🌍 Público</option>
+            <option value="friends">👥 Solo amigos</option>
+            <option value="private">🔒 Solo yo</option>
+          </select>
+          <span id="storyFileName" class="muted"></span>
+          <button class="primary-btn" id="storyPublishBtn">Publicar historia</button>
+          <button class="text-btn" id="storyCancelBtn">Cancelar</button>
+        </div>
+        <div class="upload-hint">Tu historia se publicará con un texto y desaparecerá en 24 horas.</div>
+      </div>
+
+      <div id="storyViewer" class="story-viewer hidden" role="dialog" aria-modal="true">
+        <button class="story-close" id="storyCloseBtn" title="Cerrar">✕</button>
+        <div class="story-stage" id="storyStage"></div>
+        <div class="story-stage-foot">
+          <strong id="storyViewAuthor"></strong>
+          <p id="storyViewText"></p>
+          <small id="storyViewTime"></small>
+          <button class="story-delete hidden" id="storyDeleteBtn">Eliminar mi historia</button>
+        </div>
+      </div>
+
+      <section class="composer card">
+        <div class="composer-top">
+          <div class="avatar" id="composerAvatar">?</div>
+          <textarea id="postText" rows="2" placeholder="¿Qué quieres compartir hoy?"></textarea>
+        </div>
+        <div class="composer-bottom">
+          <label class="attach">▧ Foto o video <input type="file" id="mediaInput" accept="image/*,video/mp4,video/webm,video/quicktime"></label>
+          <select id="postVisibility" title="Quién puede ver esta publicación">
+            <option value="public">🌍 Público</option>
+            <option value="friends">👥 Solo amigos</option>
+            <option value="private">🔒 Solo yo</option>
+          </select>
+          <span id="fileName" class="muted"></span>
+          <button class="primary-btn" id="publishBtn">Publicar</button>
+        </div>
+        <div class="upload-hint">Imágenes y videos cortos. Máximo inicial: 50 MB por archivo.</div>
+      </section>
+
+      <div class="section-heading"><h2>Publicaciones recientes</h2><span class="muted">Tu comunidad</span></div>
+      <div id="postsList" class="posts-list">
+        <div class="loading card">Cargando publicaciones...</div>
+      </div>
+    </section>
+
+    <aside class="rightbar">
+      <section class="card right-card online-card">
+        <div class="section-heading compact">
+          <h3>En línea ahora</h3>
+          <span class="online-badge" id="onlineCount">0</span>
+        </div>
+        <div id="onlineList" class="online-list">
+          <p class="muted small-text">Cargando conectados...</p>
+        </div>
+      </section>
+      <section class="card right-card">
+        <div class="section-heading compact"><h3>Personas que podrías conocer</h3></div>
+        <p class="muted small-text">Muy pronto podrás descubrir personas y enviar solicitudes de amistad.</p>
+        <a class="outline-btn full" href="amigos.html">Descubrir personas</a>
+      </section>
+      <section class="card right-card">
+        <h3>Conecta con respeto</h3>
+        <p class="muted small-text">Cuida tu información personal. Bloquea o reporta cualquier comportamiento inapropiado.</p>
+      </section>
+      <p class="footer-note">CONECTA © 2026 · Amistad, comunidad y nuevas oportunidades.</p>
+    </aside>
+  </main>
+  <div id="toast" class="toast" role="status"></div>
+  <script type="module" src="js/app.js"></script>
+  <script type="module" src="js/historias.js"></script>
+  <script type="module" src="js/presencia.js"></script>
+
+</html>
+

@@ -1,0 +1,202 @@
+﻿
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mi perfil | CONECTA</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="css/miperfil.css">
+
+    <script type="module" src="js/miperfil.js"></script>
+<script src="js/theme.js"></script></head>
+
+<body>
+
+<header class="perfil-header">
+    <a href="index.html" class="perfil-logo">CONECTA<span>♥</span></a>
+
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="conocer-personas.html">Conocer personas</a>
+        <a href="mensajes.html">Mensajes</a>
+    </nav>
+</header>
+
+<main class="perfil-container">
+
+    <div class="perfil-portada">
+        <img id="fotoPortada"
+             src="https://placehold.co/1200x350?text=Mi+portada"
+             alt="Portada">
+
+        <label class="cambiar-portada">
+            📷 Cambiar portada
+            <input type="file" id="archivoPortada" accept="image/*">
+        </label>
+    </div>
+
+    <section class="perfil-principal">
+
+        <div class="perfil-foto-box">
+            <img id="fotoPerfil"
+                 src="https://placehold.co/200x200?text=Perfil"
+                 alt="Foto de perfil">
+
+            <label class="cambiar-foto">
+                📷
+                <input type="file" id="archivoPerfil" accept="image/*">
+            </label>
+        </div>
+
+        <div class="perfil-identidad">
+            <h1 id="nombreUsuario">Mi nombre</h1>
+            <p id="ubicacionUsuario">📍 Mi ciudad</p>
+            <span id="estadoPerfil">Miembro de CONECTA</span>
+            <a href="mensajes.html" class="btn-editar" style="display:inline-block;margin-left:12px;text-decoration:none;">💬 Mi chat</a>
+        </div>
+
+        <button id="btnEditar" class="btn-editar">
+            ✏️ Editar perfil
+        </button>
+
+    </section>
+
+    <section class="perfil-contenido">
+
+        <div class="perfil-columna">
+
+            <article class="perfil-card">
+                <h2>Sobre mí</h2>
+                <p id="biografiaUsuario">
+                    Cuéntales a los demás un poco sobre ti.
+                </p>
+            </article>
+
+            <article class="perfil-card">
+                <h2>Información personal</h2>
+
+                <div class="dato">
+                    <span>🎂 Edad</span>
+                    <strong id="edadUsuario">No indicada</strong>
+                </div>
+
+                <div class="dato">
+                    <span>📍 Ciudad</span>
+                    <strong id="ciudadUsuario">No indicada</strong>
+                </div>
+
+                <div class="dato">
+                    <span>❤️ Estado sentimental</span>
+                    <strong id="estadoSentimental">No indicado</strong>
+                </div>
+
+                <div class="dato">
+                    <span>💕 Busco</span>
+                    <strong id="buscoUsuario">No indicado</strong>
+                </div>
+            </article>
+
+            <article class="perfil-card">
+                <h2>Mis intereses</h2>
+                <div id="interesesUsuario" class="intereses-lista">
+                    <span>Agrega tus intereses</span>
+                </div>
+            </article>
+
+        </div>
+
+        <div class="perfil-columna">
+
+            <article class="perfil-card">
+                <div class="titulo-galeria">
+                    <h2>Mis fotografías</h2>
+                    <label class="btn-subir">
+                        + Agregar fotos
+                        <input type="file" id="archivoGaleria"
+                               accept="image/*" multiple>
+                    </label>
+                </div>
+
+                <div id="galeriaFotos" class="galeria">
+                    <p>Tus fotografías aparecerán aquí.</p>
+                </div>
+            </article>
+
+            <article class="perfil-card">
+                <h2>Mi presentación</h2>
+                <p>
+                    Comparte quién eres, qué te gusta y qué esperas
+                    encontrar en CONECTA.
+                </p>
+            </article>
+
+        </div>
+
+    </section>
+
+</main>
+
+<!-- MODAL EDITAR PERFIL -->
+
+<div class="modal" id="modalEditar">
+
+    <div class="modal-contenido">
+
+        <div class="modal-titulo">
+            <h2>Editar mi perfil</h2>
+            <button id="cerrarModal">×</button>
+        </div>
+
+        <form id="formPerfil">
+
+            <label>Nombre completo</label>
+            <input type="text" id="campoNombre" maxlength="80" required>
+
+            <label>Edad</label>
+            <input type="number" id="campoEdad" min="18" max="120">
+
+            <label>Ciudad</label>
+            <input type="text" id="campoCiudad" maxlength="80">
+
+            <label>Sobre mí</label>
+            <textarea id="campoBio" rows="4" maxlength="500"></textarea>
+
+            <label>Estado sentimental</label>
+            <select id="campoEstado">
+                <option value="">Seleccionar</option>
+                <option value="Soltero/a">Soltero/a</option>
+                <option value="En una relación">En una relación</option>
+                <option value="Casado/a">Casado/a</option>
+                <option value="Prefiero no decirlo">Prefiero no decirlo</option>
+            </select>
+
+            <label>¿Qué estás buscando?</label>
+            <select id="campoBusco">
+                <option value="">Seleccionar</option>
+                <option value="amistad">Amistad</option>
+                <option value="noviazgo">Noviazgo</option>
+                <option value="seria">Relación seria</option>
+            </select>
+
+            <label>Mis intereses (separados por comas)</label>
+            <input type="text" id="campoIntereses"
+                   placeholder="Música, viajes, deportes...">
+
+            <button type="submit" class="btn-guardar">
+                Guardar cambios
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+<div id="perfilMensaje" class="perfil-mensaje"></div>
+
+
+</html>
+

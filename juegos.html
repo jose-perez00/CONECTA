@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Juegos — CONECTA</title>
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/juegos.css">
+  <script src="js/theme.js"></script>
+</head>
+
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html"><span class="brand-mark">C</span> CONECTA</a>
+    <nav class="top-actions">
+      <a class="icon-btn" href="index.html">⌂</a>
+      <a class="icon-btn" href="amigos.html">♧</a>
+      <a class="icon-btn" href="mensajes.html">✉</a>
+      <a class="icon-btn active" href="juegos.html">🎮</a>
+      <button class="avatar small" id="myAvatar" title="Mi perfil">?</button>
+      <button class="text-btn" id="logoutBtn">Salir</button>
+    </nav>
+  </header>
+
+  <main class="games-layout">
+    <section class="games-main">
+      <div class="welcome-row">
+        <div>
+          <p class="eyebrow">JUEGOS SOCIALES</p>
+          <h1>Trivias y retos con tus amigos</h1>
+        </div>
+      </div>
+
+      <section class="card game-new">
+        <h3>Nueva partida</h3>
+        <div class="game-new-row">
+          <select id="gameKind">
+            <option value="trivia">🧠 Trivia de preguntas</option>
+            <option value="reto">🔥 Reto personalizado</option>
+          </select>
+          <select id="gameFriend">
+            <option value="">Cargando amigos...</option>
+          </select>
+        </div>
+        <div id="challengeGroup" class="hidden">
+          <textarea id="gameChallenge" rows="2"
+            placeholder="Escribe el reto: «Adivina mi canción favorita», «¿Cuántos idiomas hablo?»..."></textarea>
+        </div>
+        <button class="primary-btn" id="startGameBtn">Enviar invitación a jugar</button>
+        <p class="muted small-text">Solo puedes jugar con amigos que ya aceptaron tu solicitud.</p>
+      </section>
+
+      <div class="section-heading">
+        <h2>Tus partidas</h2><span class="muted">Actualización en tiempo real</span>
+      </div>
+      <div id="gamesList" class="games-list">
+        <div class="card loading">Cargando partidas...</div>
+      </div>
+    </section>
+
+    <div id="gameArena" class="game-arena hidden"></div>
+  </main>
+
+  <div id="toast" class="toast" role="status"></div>
+  <script type="module" src="js/juegos.js"></script>
+</body>
+
+</html>

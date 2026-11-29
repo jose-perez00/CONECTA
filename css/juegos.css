@@ -1,0 +1,29 @@
+/* ===== JUEGOS SOCIALES ===== */
+.games-layout{max-width:1000px;margin:28px auto;padding:0 22px}
+.games-main{max-width:640px}
+.game-new{padding:18px;margin-bottom:22px}
+.game-new h3{margin-bottom:12px}
+.game-new-row{display:grid;gap:10px;margin-bottom:12px}
+.game-new select,.game-new textarea{border:1px solid #dfe6ef;border-radius:9px;padding:11px;outline:0;background:#fff;width:100%;font:inherit}
+#challengeGroup{margin-bottom:12px}
+.game-new .primary-btn{width:100%}
+.games-list{display:grid;gap:14px}
+.game-card{padding:15px}
+.game-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.game-kind{font-weight:800;color:var(--blue);background:#e8f1ff;border-radius:8px;padding:3px 10px;font-size:12px}
+html.oscuro .game-kind{background:#1a2c4d;color:#7db0ff}
+.game-head small{color:var(--muted)}
+.game-result{font-weight:700;margin-left:auto}
+.game-actions{display:flex;gap:10px;margin-top:12px}
+.game-arena{margin-top:20px}
+.game-stage{padding:22px}
+.game-stage h2{margin-bottom:14px}
+.game-stage .challenge-text{font-size:17px;line-height:1.6;margin-bottom:14px}
+.game-stage textarea{width:100%;border:1px solid #dfe6ef;border-radius:9px;padding:11px;font:inherit;outline:0;margin-bottom:12px}
+.game-progress{font-size:11px;font-weight:800;letter-spacing:1px;color:var(--blue);margin-bottom:10px;text-transform:uppercase}
+.game-options{display:grid;gap:9px;margin-bottom:14px}
+.game-option{border:1px solid #dfe6ef;background:#fff;border-radius:10px;padding:12px 14px;text-align:left;font-weight:600;transition:.15s}
+.game-option:hover{border-color:var(--blue);background:#e8f1ff;transform:translateX(3px)}
+html.oscuro .game-option{background:#151f2e;border-color:#31435c;color:var(--ink)}
+html.oscuro .game-option:hover{background:#1a2c4d}
+html.oscuro .game-new select,html.oscuro .game-new textarea,html.oscuro .game-stage textarea{background:#0f1826;border-color:#31435c;color:var(--ink)}
